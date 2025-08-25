@@ -1,0 +1,6 @@
+.vs
+Debug
+Project1/Debug
+External Libraries/
+External Libraries/GLFW/docs/
+
