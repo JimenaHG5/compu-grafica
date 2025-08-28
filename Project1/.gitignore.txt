@@ -1,0 +1,4 @@
+.vs
+Debug
+Project1/Debug
+External Libraries/
